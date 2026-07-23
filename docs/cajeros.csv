@@ -1,0 +1,9 @@
+﻿id,nombre,direccion,ciudad,horario,estado
+ATM001,NovaPay Centro,Torre NovaPay Piso 1,Ciudad de México,24/7,activo
+ATM002,NovaPay Reforma,Av Reforma 250,Ciudad de México,24/7,activo
+ATM003,NovaPay Polanco,Masaryk 100,Ciudad de México,24/7,activo
+ATM004,NovaPay Guadalajara,Av López Mateos 500,Guadalajara,24/7,activo
+ATM005,NovaPay Monterrey,Av Vasconcelos 300,Monterrey,Lun-Dom 6AM-11PM,activo
+ATM006,NovaPay Puebla,Blvd Héroes 150,Puebla,24/7,mantenimiento
+ATM007,NovaPay Querétaro,Av 5 de Febrero 200,Querétaro,24/7,activo
+ATM008,NovaPay Tijuana,Blvd Agua Caliente 400,Tijuana,Lun-Dom 7AM-10PM,activo

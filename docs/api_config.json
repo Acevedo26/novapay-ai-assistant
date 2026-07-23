@@ -1,0 +1,38 @@
+{
+  "api_version": "2.1.0",
+  "base_url": "https://api.novapay.com/v2",
+  "endpoints": {
+    "auth": {
+      "login": "/auth/login",
+      "logout": "/auth/logout",
+      "refresh_token": "/auth/refresh",
+      "2fa_verify": "/auth/2fa/verify"
+    },
+    "accounts": {
+      "get_balance": "/accounts/{account_id}/balance",
+      "get_transactions": "/accounts/{account_id}/transactions",
+      "update_profile": "/accounts/{account_id}/profile"
+    },
+    "transfers": {
+      "create_transfer": "/transfers/create",
+      "get_status": "/transfers/{transfer_id}/status",
+      "cancel_transfer": "/transfers/{transfer_id}/cancel"
+    },
+    "cards": {
+      "list_cards": "/cards",
+      "block_card": "/cards/{card_id}/block",
+      "unblock_card": "/cards/{card_id}/unblock",
+      "request_replacement": "/cards/{card_id}/replace"
+    }
+  },
+  "rate_limits": {
+    "requests_per_minute": 60,
+    "requests_per_hour": 1000,
+    "requests_per_day": 10000
+  },
+  "security": {
+    "encryption": "AES-256",
+    "protocol": "TLS 1.3",
+    "auth_method": "OAuth 2.0 + JWT"
+  }
+}
