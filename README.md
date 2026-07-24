@@ -172,7 +172,7 @@ Abre tu navegador en: **http://localhost:8501**
 
 https://github.com/user-attachments/assets/2eadf33f-0777-46eb-8203-8424c9c82fc1
 
-> **Deployment en la nube:** `[URL del deployment — próximamente]`
+> **Deployment en la nube:** `https://novapay-ai-assistant-kgqsenygfwehnwu5wsf3rd.streamlit.app/`
 
 ---
 
