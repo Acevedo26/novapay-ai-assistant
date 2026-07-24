@@ -507,8 +507,11 @@ if "vectorstore" not in st.session_state:
         )
     with st.spinner("Cargando base de datos vectorial..."):
         if not os.path.exists(PERSIST_DIR):
-            st.error("No se encontró la base de datos. Ejecuta `ingest.py` primero.")
-            st.stop()
+            st.info("Creando base de datos vectorial por primera vez (esto tomará un minuto)...")
+            from ingest import main as run_ingestion
+            run_ingestion()
+            st.success("¡Base de datos creada exitosamente!")
+            
         vectorstore = Chroma(
             persist_directory=PERSIST_DIR,
             embedding_function=embeddings,
