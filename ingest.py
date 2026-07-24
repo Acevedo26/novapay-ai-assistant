@@ -15,7 +15,7 @@ from langchain_core.documents import Document
 
 # Configuración
 DOCS_DIR = "./docs"
-PERSIST_DIR = "./chroma_db"
+PERSIST_DIR = "/tmp/chroma_db"
 
 def load_documents():
     """
